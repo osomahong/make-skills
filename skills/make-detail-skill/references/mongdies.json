@@ -1,0 +1,41 @@
+{
+  "source": "https://m.mongdies.com/product/detail.html?product_no=121",
+  "images": [
+    {"width": 1000, "height": 1902, "sha256": "944a4a84cb72a38491814d476691dde1022cc89570567a1b9306a54200a614a1"},
+    {"width": 1000, "height": 10745, "sha256": "cbe02a42af2e48184f25decd0c499cc018dbfb90fac2a2e50a495f300ac12292"},
+    {"width": 1000, "height": 13694, "sha256": "4f12130355f0d0865a28d591e8e78e899ed562e46aa98afe1f9309daed02b938"},
+    {"width": 1000, "height": 9178, "sha256": "74c2ec4e9c86f6b45fb3949e2789311ae090450779d8dc5ecb4f468f2c3e57b5"},
+    {"width": 1000, "height": 7508, "sha256": "a8b12853c9406eef1bf3c90f14220fa9d07ab80cce0d5314c45a8053e450bf8e"},
+    {"width": 1000, "height": 5885, "sha256": "a2efd866ea2ab1dbd41d03a061609fa562948f7ccc3ea2d01fa615dbac3b0350"},
+    {"width": 1000, "height": 3579, "sha256": "a55740c7d1a9bd04ef3a43e5fc6e9c998e36a4fca9512d7ac1e74522736a355e"},
+    {"width": 1000, "height": 1719, "sha256": "6d2c02cbb12a737f51a97a306eb4bb798526006c3f8420d0f571293df73bdb03"}
+  ],
+  "rows": [
+    {"file": 0, "start": 0, "end": 1902, "label": "차이 소개", "layout": "동일한 바닥선 위 2개 제품, 우측 강조, 아래 5행"},
+    {"file": 1, "start": 0, "end": 2403, "label": "대표 화보", "layout": "제목 아래 큰 전경 제품과 뒤쪽 제품, 오른쪽 배지, 하단 3열"},
+    {"file": 1, "start": 2403, "end": 4780, "label": "핵심 수치", "layout": "중앙 주인공과 양쪽 반복, 위 수치와 아래 2행"},
+    {"file": 1, "start": 4780, "end": 6680, "label": "사용 장면", "layout": "질문 아래 2행 2열, 아래 짧은 문단"},
+    {"file": 1, "start": 6680, "end": 8818, "label": "외형", "layout": "중앙 정렬 카피와 단독 제품 전폭 사진"},
+    {"file": 1, "start": 8818, "end": 10745, "label": "특징 요약", "layout": "가로 겹원 3개와 아래 사용 사진"},
+    {"file": 2, "start": 0, "end": 1554, "label": "제품 소개", "layout": "중앙 정렬 문단에서 아래 전폭 사진으로 연결"},
+    {"file": 2, "start": 1554, "end": 3030, "label": "사용 환경", "layout": "중앙 제목과 하단 사진"},
+    {"file": 2, "start": 3030, "end": 5084, "label": "선택 기준", "layout": "흰 목록 오른쪽 아래 제품을 겹쳐 배치"},
+    {"file": 2, "start": 5084, "end": 6933, "label": "사용 자세", "layout": "왼쪽 목록과 오른쪽 사용 장면"},
+    {"file": 2, "start": 6933, "end": 8000, "label": "핵심 구조", "layout": "작은 번호와 밝은 요약 사각형"},
+    {"file": 2, "start": 8000, "end": 11530, "label": "수치 해석", "layout": "큰 사진과 하단 수치 그래프"},
+    {"file": 2, "start": 11530, "end": 13694, "label": "조건 비교", "layout": "동일한 기준선의 두 열과 굵은 숫자"},
+    {"file": 3, "start": 0, "end": 3030, "label": "접사", "layout": "아래쪽이 둥근 사진과 중앙 정렬 설명"},
+    {"file": 3, "start": 3030, "end": 4520, "label": "작동 원리", "layout": "중심 피사체와 부품별 주석"},
+    {"file": 3, "start": 4520, "end": 6864, "label": "조작", "layout": "전폭 이미지 위 설명 2열"},
+    {"file": 3, "start": 6864, "end": 9178, "label": "구성 요소", "layout": "요약 3행과 세로로 쌓은 구조 그림"},
+    {"file": 4, "start": 0, "end": 2990, "label": "제품 정보", "layout": "범례와 정렬된 2열"},
+    {"file": 4, "start": 2990, "end": 4640, "label": "특징 강조", "layout": "가운데 가로로 확대된 한 줄"},
+    {"file": 4, "start": 4640, "end": 6030, "label": "조건별 차이", "layout": "두 이미지와 조건별 설명"},
+    {"file": 4, "start": 6030, "end": 7508, "label": "핵심 숫자", "layout": "흰 배경의 큰 숫자"},
+    {"file": 5, "start": 0, "end": 3780, "label": "세부 구성", "layout": "사진 3열 2행과 부분별 설명 6행"},
+    {"file": 5, "start": 3780, "end": 5885, "label": "세부 질감", "layout": "접사와 그 아래 가로 눈금"},
+    {"file": 6, "start": 0, "end": 2880, "label": "사용 순서", "layout": "사진 또는 그림 4칸 아래 단계별 설명"},
+    {"file": 6, "start": 2880, "end": 3579, "label": "한 줄 요약", "layout": "좌측 제목과 우측 제품"},
+    {"file": 7, "start": 0, "end": 1719, "label": "구매 기준", "layout": "사진 2열과 바로 밑 비교표"}
+  ]
+}
